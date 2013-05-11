@@ -1,0 +1,16 @@
+I am an electrical engineer by education since 1978, a software engineer by vocation since 1983, and an amateur radio operator as a hobbyist since 1971. In my spare time, I have written and continue to maintain a specialized Windows software application for radio contesting, <a href="http://writelog.com">WriteLog for Windows</a>.
+
+Over my software career, I have worked on real time data acquisition products, massively parallel numeric computations, and in many programming languages and architectures from assembly language through C++, Java, and C# and others.
+
+For this home automation project, I am willing to spend significant amounts of development time understanding free open source software products in order to reduce the costs of having and maintaining the product, and with the gamble that learning these tools may pay off in future software endeavors. The primary open source products used in this project include, but are not limited to:
+<ul>
+	<li>Linux (the <a href="http://ubuntu.com">Ubuntu</a> package)</li>
+	<li><a href="http://apache.org">Apache</a> web server</li>
+	<li><a href="http://git-scm.com">git</a> source code control</li>
+	<li><a href="http://www.gnuplot.info/">gnuplot</a> mathematical plotting package</li>
+	<li><a href="http://www.perl.org">perl</a> programming language</li>
+	<li><a href="http://gcc.gnu.org/">g++</a> compiler</li>
+	<li><a href="http://www.openssl.org">openssl</a> secure socket library communications</li>
+	<li><a href="http://wordpress.com">wordpress</a> blogging and website maintenance</li>
+</ul>
+Wayne Wright
