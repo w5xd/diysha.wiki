@@ -1,6 +1,8 @@
 If you purchase, say, a wi-fi thermostat, or a remote light switch control, the instructions likely tell you how to create a username and password to login to the vendor's website before you can access your home remotely. Maybe they'll also want to setup a way to start charging you for the service.
 
+<p align='center'>
 <a href="http://diyhomeautomationblog.files.wordpress.com/2013/05/homeautomationblog12.png"><img class="alignnone size-medium wp-image-51" alt="HomeAutomationBlog1" src="http://diyhomeautomationblog.files.wordpress.com/2013/05/homeautomationblog12.png?w=300" width="573" height="319" /></a>
+</p>
 
 You must already have an internet connection in the house you want to control. The vendor's device needs to be configured not only to reside on your home network (probably with wi-fi or wired ethernet) but also needs to be configured to login to your particular user account with your settings and private information that you have entered on their website. The configuration looks like the picture above. The curvy lines in the picture you hope are implemented with http secured with ssl, which appears in your web browser as a web address that starts with the letters <code>"https://"</code>. What does that mean? If you want to set up a home automation system, there is no need to understand the details of those acronyms, but you really should understand what security risks you are taking when you follow the vendor instructions.
 
