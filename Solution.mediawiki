@@ -1,5 +1,5 @@
 This website describes a way to set up a home automation installation in which only you and those you choose have access to the secret information necessary to monitor and control your automated home. This diagram shows in general terms how the final installation is going to work, and summarizes the kind of software and hardware you will need. Subsequent pages will fill in the details for how to accomplish this.
-<a href="http://diyhomeautomationblog.files.wordpress.com/2013/05/homeautomationblog3.png"><img class="alignnone size-medium wp-image-77" alt="HomeAutomationBlog3" src="http://diyhomeautomationblog.files.wordpress.com/2013/05/homeautomationblog3.png?w=300" width="541" height="271" /></a>
+<img  alt="HomeAutomationBlog3" src="HomeAutomationBlog3.png" />
 <h3>All incoming connections are routed to the PC and secure webserver.</h3>
 While the house router accomplishes interconnect among all the communicating devices in your home automation installation (along with any PC desktops, internet telephones; anything that needs access to the internet), connection requests <b><i>originating outside your house</i></b> are sent only to the server PC, in which only the secured webserver responds. The interconnect function of the router is depicted with lightly dashed lines, while the home automation control and monitoring depicted by the curvy heavier lines.
 
