@@ -1,0 +1,3 @@
+<img src='HomeAutomationScreenShot2.png' alt='screenshot'>
+<p> The software in this repo enabled the construction of the website with the screenshot above. The top frame graphs various temperatures in the house being controlled and monitored. The lower frames, left to right, are thermostat interface, insteon device interface (including a map of them on the house floor plan), and two web cameras. The house floor plan and the web camera pictures are deliberately distorted.
+</p>
