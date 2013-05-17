@@ -33,5 +33,5 @@ When apache2 is built, you have to chose among its <a href='http://httpd.apache.
 </pre>
 </p>
 
-<p><a>Next</a></p>
+<p><a href='Easy-Way'>Next</a></p>
 <p><a href='Screen-Shot'>Previous</a><p>
