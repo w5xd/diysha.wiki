@@ -4,4 +4,4 @@ I am simply not willing to provide any vendor with that much information about m
 
 <a href='wiki/Security-Risks'>Security Risks</a><br/>
 <a href='wiki/Solution'>A Solution</a> <br/>
-<a href='wiki/ScreenShot'>Screen Shot<a> <br/>
+<a href='wiki/ScreenShot'>Screen Shot</a> <br/>
