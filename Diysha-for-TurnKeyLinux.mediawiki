@@ -1,0 +1,1 @@
+<p>Given a TurnKeyLinux core upgraded with the software prerequisites for diysha, here is how to get diysha installed.</p>
