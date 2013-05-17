@@ -27,7 +27,15 @@ In the Audio section you can disable Audio support (diysha won't need it). And c
 <p align='center'><img alt='diysha vm10' src='InstallScreens/vboxHa10.gif'/></p>
 Continue to the Serial Ports section. You must Enable Serial Port for COM1, set it to Host Device, and the "Port/File Path" must be the serial port of your installed insteon PLM modem. (The USB versions of the modem show up as serial ports when you plug them in and install drivers.)
 <p align='center'><img alt='diysha vm11' src='InstallScreens/vboxHa11.gif'/></p>
-No more changes are needed in the Virtual Machine, so click OK, which takes you back to the main VirtualBox Manager window.
+No more changes are needed in the Virtual Machine, so click OK, which takes you back to the main VirtualBox Manager window. You can start the virtual machine for the first time. <b>There is one thing you need to know before starting the VirtualMachine for the first time:</b> VirtualBox will capture your mouse into its screen. If you think your mouse is "hung" or "lost", then press the CTRL key on the RIGHT side of your keyboard to get your mouse back! If all goes well, TurnKey linux will boot up in the virtual machine and ask you to set the root password (and take over your mouse). <i>This password is important.</i> This virtual machine is the one that will be exposed to raw and wild internet and must be secured against intruders.
+<p align='center'><img alt='diysha tk1' src='InstallScreens/tk1.gif'/></p>
+It will ask you to confirm, and then take you to the Hub Services screen. I recommend you SKIP by typing the TAB key twice, and then ENTER.
+<p align='center'><img alt='diysha tk2' src='InstallScreens/tk2.gif'/></p>
+It offers to do security updates now. We will do them later down this page, so type TAB once to highlight SKIP, and then ENTER.
+<p align='center'><img alt='diysha tk3' src='InstallScreens/tk3.gif'/></p>
+Which takes you to this screen.
+<p align='center'><img alt='diysha tk4' src='InstallScreens/tk4.gif'/></p>
+
 <h3>The Other Prequisites</h3>
 
 <p></p>
