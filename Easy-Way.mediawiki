@@ -35,8 +35,19 @@ It offers to do security updates now. We will do them later down this page, so t
 <p align='center'><img alt='diysha tk3' src='InstallScreens/tk3.gif'/></p>
 Which takes you to this screen.
 <p align='center'><img alt='diysha tk4' src='InstallScreens/tk4.gif'/></p>
+I have assumed up to this point you are running this virtual machine on a home network where you have a cable router or dsl router that connects your home to the internet. Such a router has a DHCP service installed, which is how the TurnKey Linux virtual machine acquired the address 192.168.1.104 in my home network. Your addresses will almost certainly be different from mine. We have a running virtual machine now. We can start installing the rest of the components needed for diysha.
 
 <h3>The Other Prequisites</h3>
-
+The dishya git archive has a script designed to download all its required prerequisites into a turnkeylinux core installation. You can use the turnkeylinux webmin application to make that happen. Bring up a browser window and type in the "Webmin:" address your Configuration Console gave you. In my case, it was <pre>https://192.168.1.104:12321</pre>. Don't leave off the "s" or the 12321 part. I was running FireFox for this demo, which gave the following warning. Your browser should also give a similar warning.
+<p align='center'><img alt='diysha webmin1' src='InstallScreens/webmin1.gif'/></p>
+Then it asks you for the root password you set earlier.
+<p align='center'><img alt='diysha webmin2' src='InstallScreens/webmin2.gif'/></p>
+And finally brings you to the webmin screen. Find the "Tools" menu and pull it down and click Upload and Download.
+<p align='center'><img alt='diysha webmin3' src='InstallScreens/webmin3.gif'/></p>
+Now type in (or cut and paste from this window into your webmin window) the following two URLs:
+https://github.com/w5xd/diysha/blob/master/turnkeylinux/HaPrerequisites<br/>
+https://github.com/w5xd/diysha/blob/master/turnkeylinux/run_prereq.sh<br>
+Type in "root" under Directory so your screen looks like this, and then click "Download URLs".
+<p align='center'><img alt='diysha webmin4' src='InstallScreens/webmin4.gif'/></p>
 <p></p>
 <p><a href='Getting-Started'>Previous</a></p>
