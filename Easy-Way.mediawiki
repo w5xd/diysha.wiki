@@ -45,9 +45,10 @@ Then it asks you for the root password you set earlier.
 And finally brings you to the webmin screen. Find the "Tools" menu and pull it down and click Upload and Download.
 <p align='center'><img alt='diysha webmin3' src='InstallScreens/webmin3.gif'/></p>
 Now type in (or cut and paste from this window into your webmin window) the following two URLs:
-https://github.com/w5xd/diysha/blob/master/turnkeylinux/HaPrerequisites<br/>
-https://github.com/w5xd/diysha/blob/master/turnkeylinux/run_prereq.sh<br>
+http://github.com/w5xd/diysha/blob/master/turnkeylinux/HaPrerequisites<br/>
+http://github.com/w5xd/diysha/blob/master/turnkeylinux/run_prereq.sh<br>
 Type in "root" under Directory so your screen looks like this, and then click "Download URLs".
+It should download the two files into /root.
 <p align='center'><img alt='diysha webmin4' src='InstallScreens/webmin4.gif'/></p>
 <p></p>
 <p><a href='Getting-Started'>Previous</a></p>
