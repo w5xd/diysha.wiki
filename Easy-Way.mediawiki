@@ -3,7 +3,17 @@
 <h3>VirtualBox</h3>
 This Easy Way requires that you install only one software package directly on your PC: <a href='https://www.virtualbox.org/wiki/Downloads'>VirtualBox</a>. Click the link and download and install the one appropriate for your operating system. VirtualBox has an "Extension Pack" that is not required by diysha, but has some features you may want so you should install it when VirtualBox offers to install it. The list of platforms supported by VirtualBox is <a href='https://www.virtualbox.org/wiki/End-user_documentation'>here</a>. You can launch VirtualBox, but we're not quite ready to use it yet. It will look like this. <p align='center'><img alt='vbox screen' src='installScreens/vbox1.gif'/></p>
 <h3>TurnkeyLinux</h3>
-The Easy Way is to download a pre-configured virtual disk that has Linux already installed on it, but without any extras that we don't need. The smallest package that meets these requirement is the <a href='http://turnkeylinux.org/core'> turnkeylinux core</a> product. You can click the "160MB VM" link on that turnkeylinux page, or download the virtual disk from <a href='http://www.turnkeylinux.org/download?file=turnkey-core-12.0-squeeze-x86-vmdk.zip'>here</a>.
+The Easy Way is to download a pre-configured virtual disk that has Linux already installed on it, but without any extras that we don't need. The smallest package that meets these requirement is the <a href='http://turnkeylinux.org/core'> turnkeylinux core</a> product. You can click the "160MB VM" link on that turnkeylinux page, or download the virtual disk from <a href='http://www.turnkeylinux.org/download?file=turnkey-core-12.0-squeeze-x86-vmdk.zip'>here</a>. The zip file download contains the virtual disk image, turnkey-core-12.0-squeeze-x86.vmdk that VirtualBox can use. None of the other files in the zip archive are useful to VirtualBox. That vmdk file unpacks to 529MB, but you must find a disk with at least 2000MB free for it. Getting the rest of diysha into that virtual machine will require at least 1500MB. For the purpose of this page, I chose to unzip just the vmdk file and I renamed it to turnkey-core-12.0-squeeze-x86_diysha.vmdk.
+<h3>Creating the virtual machine for diysha</h3>
+Click the "New" button in VirtualBox and fill in the screen this way. Then click Next.
+<p align='center'><img alt='diysha vm1' src='InstallScreens/vboxHa1.gif'/></p>
+Change the memory setting to 512 and click Next.
+<p align='center'><img alt='diysha vm2' src='InstallScreens/vboxHa2.gif'/></p>
+Change to "Do not add a virtual hard drive" and click Create. It will give you a warning about no hard drive. Click OK.
+<p align='center'><img alt='diysha vm2' src='InstallScreens/vboxHa3.gif'/></p>
+Now you have VirtualBox that looks like this.
+<p align='center'><img alt='diysha vm2' src='InstallScreens/vboxHa4.gif'/></p>
+
 <h3>The Other Prequisites</h3>
 
 <p></p>
