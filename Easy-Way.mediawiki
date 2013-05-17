@@ -3,7 +3,7 @@
 <h3>VirtualBox</h3>
 This Easy Way requires that you install only one software package directly on your PC: <a href='https://www.virtualbox.org/wiki/Downloads'>VirtualBox</a>. Click the link and download and install the one appropriate for your operating system. VirtualBox has an "Extension Pack" that is not required by diysha, but has some features you may want so you should install it when VirtualBox offers to install it. The list of platforms supported by VirtualBox is <a href='https://www.virtualbox.org/wiki/End-user_documentation'>here</a>.
 <h3>TurnkeyLinux</h3>
-
+The Easy Way is to download a pre-configured virtual disk that has Linux already installed on it, but without any extras that we don't need. The smallest package that meets these requirement is the <a href='http://turnkeylinux.org/core'> turnkeylinux core</a> product. You can click the "160MB VM" link on that turnkeylinux page, or download the virtual disk from <a href='http://www.turnkeylinux.org/download?file=turnkey-core-12.0-squeeze-x86-vmdk.zip'>here</a>.
 <h3>The Other Prequisites</h3>
 
 <p></p>
