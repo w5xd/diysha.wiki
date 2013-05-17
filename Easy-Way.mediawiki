@@ -1,6 +1,6 @@
 <h3>An Easy Way to Start with Diysha</h3>
 <p>This page will walk you through a particular way of getting apache2, perl and mod_perl that will work with the diysha product, that will install on almost any modern PC running almost any modern operating system, and that is very unlikely to break any software you already have installed. The magic ingredient is a virtual machine with a Linux pre-installed. We will work through it step-by-step on this page. You will need to install one software package, and will need about 2GB (or 2000MB) of disk space for the virtual machine.</p>
-<p>The major security risk you take when stepping though the instructions on this page is that you must have administrator privileges to install VirtualBox. You must decided whether you trust the vendor (Oracle in this case). The instructions on this page end before we get to the point of exposing anything to the rest of the internet. Everything here happens within your home network, with the exception that we will download many 100's of MB of software.</p>
+<p>The first security risk you take when stepping though the instructions on this page is that you must have administrator privileges to install VirtualBox. You must decided whether you trust the vendor (Oracle in this case). The instructions on this page end before we get to the point of exposing anything to the rest of the internet. Everything here happens within your home network, with the exception that we will download many 100's of MB of software.</p>
 <h3>VirtualBox</h3>
 This Easy Way requires that you install only one software package directly on your PC: <a href='https://www.virtualbox.org/wiki/Downloads'>VirtualBox</a>. Click the link and download and install the one appropriate for your operating system. Its about 100MB to download. VirtualBox also has an "Extension Pack" that is not required by diysha, but has some features you may want so you should install it when VirtualBox offers to install it. The list of platforms supported by VirtualBox is <a href='https://www.virtualbox.org/wiki/End-user_documentation'>here</a>. You can launch VirtualBox, but we're not quite ready to use it yet. It will look like this. <p align='center'><img alt='vbox screen' src='installScreens/vbox1.gif'/></p>
 <h3>TurnkeyLinux</h3>
@@ -24,7 +24,7 @@ Choose Existing Disk
 <p align='center'><img alt='diysha vm8' src='InstallScreens/vboxHa8.gif'/></p>
 Browse to the vmdk file you unzipped from turnkeylinux core and select it. You should see this screen.
 <p align='center'><img alt='diysha vm9' src='InstallScreens/vboxHa9.gif'/></p>
-In the Audio section you can disable Audio support (diysha won't need it). And continue to the Network section. You must change the "Attached to" to <a href='https://www.virtualbox.org/manual/ch06.html#idp18870224'>Bridged Adapter</a>.  
+In the Audio section you can disable Audio support (diysha won't need it). And continue to the Network section. You must change the "Attached to" to <a href='https://www.virtualbox.org/manual/ch06.html#idp18870224'>Bridged Adapter</a>. The Bridged Adapter setting means that the Linux we downloaded from turnkeylinux has complete access to the same network as your PC (the "host" in the language of VirtualBox). There is a security risk here. Your PC is protected by VirutalBox from access to your PC's disk, but your home network is open for turnkeylinux to do anything. Proceed only if you decide to trust it. 
 <p align='center'><img alt='diysha vm10' src='InstallScreens/vboxHa10.gif'/></p>
 Continue to the Serial Ports section. You must Enable Serial Port for COM1, set it to Host Device, and the "Port/File Path" must be the serial port of your installed insteon PLM modem. (The USB versions of the modem show up as serial ports when you plug them in and install drivers.) For this picture, I was running Windows, and the PLM was on COM6.
 <p align='center'><img alt='diysha vm11' src='InstallScreens/vboxHa11.gif'/></p>
@@ -46,10 +46,11 @@ Then it asks you for the root password you set earlier.
 And finally you get to the webmin screen. Find the "Tools" menu and pull it down and click Upload and Download.
 <p align='center'><img alt='diysha webmin3' src='InstallScreens/webmin3.gif'/></p>
 Now type in (or cut and paste from this window into your webmin window) the following two URLs:<br/>
-<code>http://github.com/w5xd/diysha/blob/master/turnkeylinux/HaPrerequisites</code><br/>
-<code>http://github.com/w5xd/diysha/blob/master/turnkeylinux/run_prereq.sh</code><br>
+<code>http://raw.github.com/w5xd/diysha/master/turnkeylinux/HaPrerequisites</code><br/>
+<code>http://raw.github.com/w5xd/diysha/master/turnkeylinux/run_prereq.sh</code><br>
 Type in "root" under Directory so your screen looks like this, and then click "Download URLs".
 It should download the two files into /root.
 <p align='center'><img alt='diysha webmin4' src='InstallScreens/webmin4.gif'/></p>
-<p></p>
+<p>Now you have  third security decision to make. Those two files you just downloaded from this website are executable. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decided whether to trust them. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then use the Tools menu to select Command Shell. Then type in <code>source run_prereq.sh</code>and click Execute Command.</p>
+<p align='center'><img alt='diysha webmin5' src='InstallScreens/webmin5.gif'/></p>
 <p><a href='Getting-Started'>Previous</a></p>
