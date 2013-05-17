@@ -21,3 +21,5 @@ The software posted on this website is a prototype. It secures your private data
 	<li>Radio Thermostatat.<br /> The prototype has in interface for the wi-fi API from <a href="http://www.radiothermostat.com">www.radiothermostat.com</a></li>
 	<li>pcsensor.<br />USB dual thermometer from <a href="http://pcsensor.com">pcsensor.com</a>.</li>
 </ul>
+<p><a href='ScreenShot'>Next</a></p>
+<p><a href='Security-Risks'>Previous</a></p>
