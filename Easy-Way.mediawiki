@@ -10,10 +10,24 @@ Click the "New" button in VirtualBox and fill in the screen this way. Then click
 Change the memory setting to 512 and click Next.
 <p align='center'><img alt='diysha vm2' src='InstallScreens/vboxHa2.gif'/></p>
 Change to "Do not add a virtual hard drive" and click Create. It will give you a warning about no hard drive. Click OK.
-<p align='center'><img alt='diysha vm2' src='InstallScreens/vboxHa3.gif'/></p>
+<p align='center'><img alt='diysha vm3' src='InstallScreens/vboxHa3.gif'/></p>
 Now you have VirtualBox that looks like this.
-<p align='center'><img alt='diysha vm2' src='InstallScreens/vboxHa4.gif'/></p>
-
+<p align='center'><img alt='diysha vm4' src='InstallScreens/vboxHa4.gif'/></p>
+We need to make some changes the wizard did not setup correctly for diysha. Make sure the diysha machine is highlighted in the left column, and then click on the "General" tab on the right until you get to this screen.
+<p align='center'><img alt='diysha vm5' src='InstallScreens/vboxHa5.gif'/></p>
+There is nothing in the General section that must be changed for diysha, so we continue to the System section. On the System section, turn off the Floppy, move the Hard Disk up in the Boot Order before the CD, and turn OFF the "Enable absolute pointing device". The Processor and Acceleration tabs have settings that need not be changed.
+<p align='center'><img alt='diysha vm6' src='InstallScreens/vboxHa6.gif'/></p>
+No changes need be made in the Display section, so click on Storage. Find the Add Hard Disk button as in this picture, and then use left mouse button to click it.
+<p align='center'><img alt='diysha vm7' src='InstallScreens/vboxHa7.gif'/></p>
+Choose Existing Disk
+<p align='center'><img alt='diysha vm8' src='InstallScreens/vboxHa8.gif'/></p>
+Browse to the vmdk file you unzipped from turnkeylinux core and select it. You should see this screen.
+<p align='center'><img alt='diysha vm9' src='InstallScreens/vboxHa9.gif'/></p>
+In the Audio section you can disable Audio support (diysha won't need it). And continue to the Network section. You must change the "Attached to" to Bridged Adapter.
+<p align='center'><img alt='diysha vm10' src='InstallScreens/vboxHa10.gif'/></p>
+Continue to the Serial Ports section. You must Enable Serial Port for COM1, set it to Host Device, and the "Port/File Path" must be the serial port of your installed insteon PLM modem. (The USB versions of the modem show up as serial ports when you plug them in and install drivers.)
+<p align='center'><img alt='diysha vm11' src='InstallScreens/vboxHa11.gif'/></p>
+No more changes are needed in the Virtual Machine, so click OK, which takes you back to the main VirtualBox Manager window.
 <h3>The Other Prequisites</h3>
 
 <p></p>
