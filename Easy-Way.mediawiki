@@ -51,6 +51,7 @@ Now type in (or cut and paste from this window into your webmin window) the foll
 Type in "root" under Directory so your screen looks like this, and then click "Download URLs".
 It should download the two files into /root.
 <p align='center'><img alt='diysha webmin4' src='InstallScreens/webmin4.gif'/></p>
-<p>Now you have  third security decision to make. Those two files you just downloaded from this website are executable. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decided whether to trust them. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then use the Tools menu to select Command Shell. Then type in <code>source run_prereq.sh</code>and click Execute Command.</p>
+<p>Now you have  third security decision to make. Those two files you just downloaded from this website are executable. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decide whether to trust them with that access. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then, use the Tools menu to select Command Shell. Then type in <code>source run_prereq.sh</code>and click Execute Command.</p>
 <p align='center'><img alt='diysha webmin5' src='InstallScreens/webmin5.gif'/></p>
+It should switch to a screen that says, "Update and upgrade script is launched".
 <p><a href='Getting-Started'>Previous</a></p>
