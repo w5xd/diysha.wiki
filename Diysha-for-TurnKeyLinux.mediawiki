@@ -27,5 +27,7 @@ Browse to /var/HomeAutomation/HouseConfiguration.ini file. Highlight it, and the
 <p align='center'><img alt='diysha Configure01' src='InstallScreens/Configure02.gif'/></p>
 Here are the as-shipped settings of HouseConfiguration.ini
 <p align='center'><img alt='diysha Configure01' src='InstallScreens/Configure03.gif'/></p>
+<h3>Security</h3>
+The system is very definitely <b>not</b> at this point, but it should not be exposed to the internet.
 
 
