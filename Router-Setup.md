@@ -7,4 +7,4 @@ This is what the rule looks like. Note that port 22 is not required by diysha. I
 <p align='center'><img alt='diysha router' src='InstallScreens/router.gif'/></p>
 
 
-<p><a href='wiki/Configuration-Details'>Previous</a></p>
+<p><a href='Configuration-Details'>Previous</a></p>
