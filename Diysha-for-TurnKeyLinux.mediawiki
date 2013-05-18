@@ -1,12 +1,16 @@
 <p>Given a TurnKeyLinux core upgraded with the software prerequisites for diysha, here is how to get diysha installed. Note that these instructions are designed ONLY for the turnkeylinux install for diysha from <a href='Easy-Way'>here</a>.</p>
 <p>
 With the diysha virtual machine already running in VirtualBox, bring up a browser and go to the "Web shell:" URL it puts on its console when it finishes bootup. In my example, it is <pre>https://192.168.1.104:12320</pre>
-It will prompt for a username and password. The username is <code>root</code> and the password is what you set when you created the virtual machine. Once logged in, you type in this command:
+The username is <code>root</code> and the password is what you set when you created the virtual machine. Once logged in, you type in this command:
 <pre>diysha/turnkeylinux/InstallDiysha</pre>
 and then press ENTER.
 </p>
 <p align='center'><img alt='diysha command01' src='InstallScreens/command01.gif'/></p>
-It do part of the installation then pause at this screen. Type ENTER to continue. It is reminding you that the time zone setting of the Linux install must match that of the wi-fi thermostat clock will be monitoring.
+It does part of the installation, including generating a private key for your https connections. It also generates what is called self-signed certificate, also for https connections. Web browsers are designed to complain when they connect to https with self-signed. But when I am installing an automation system for my house, I don't really care whether anyone else trusts that my certificate is any good.
+
+Then it prompts you for a username and password pair that will be required for any internet login onto your home automation web page. This name and password are completely separate from any other username and passwords you might have. <i>This username/password pair is important</i>. Once we allow internet connections into this virtual machine, anyone that has, or can guess, this username/password pair will be able to access your home automation system!.
+
+It then reminds you that the time zone setting of the Linux install must match that of the wi-fi thermostat clock will be monitoring. Type ENTER to continue.
 <p align='center'><img alt='diysha command02' src='InstallScreens/command02.gif'/></p>
 Depending on your browser settings, the next screen may be a bit hard to read, but your purpose is to use arrow and tab keys and ENTER to tell the system what time zone your wi-fi thermostat clock is in.
 <p align='center'><img alt='diysha command03' src='InstallScreens/command03.gif'/></p>
@@ -14,9 +18,9 @@ When you get to the <OK> prompt and type ENTER, the Linux virtual machine will r
 <p align='center'><img alt='diysha command04' src='InstallScreens/command04.gif'/></p>
 Now you can (at long last) test that you have a webserver running with the diysha components installed. On your web browser, go to the same IP as you have been using, but this time with no port number. On my system, it is this:
 <pre>https://192.168.1.104</pre>
-It will likely warn you about security issues. Continue. And it will ask you for a username and password. The only username and password pre-configured are
-<pre>ha
-haUsersAreCool</pre>
+It will likely warn you about security issues. Continue. And it will ask you for the username and password you entered above. In my screen dump above, I had entered
+<pre>MyWebUser
+MyWebUsersPassword</pre>
 This is what your web browser should show.
 <p align='center'><img alt='diysha HaWeb01' src='InstallScreens/HaWeb01.gif'/></p>
 Here is how you edit the diysha configuration for your own installation. Browse to the webmin URL as you have before.
@@ -27,7 +31,9 @@ Browse to /var/HomeAutomation/HouseConfiguration.ini file. Highlight it, and the
 <p align='center'><img alt='diysha Configure01' src='InstallScreens/Configure02.gif'/></p>
 Here are the as-shipped settings of HouseConfiguration.ini
 <p align='center'><img alt='diysha Configure01' src='InstallScreens/Configure03.gif'/></p>
-<h3>Security</h3>
-The system is very definitely <b>not</b> at this point, but it should not be exposed to the internet.
+Before going into the configuration to match your home's hardware, let's take a break and consider the security situation
+
+<p><a href='Security-Review'>Next</a></p>
+<p><a href=''>Previous</a></p>
 
 
