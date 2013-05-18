@@ -34,6 +34,6 @@ Here are the as-shipped settings of HouseConfiguration.ini
 Before going into the configuration to match your home's hardware, let's take a break and consider the security situation
 
 <p><a href='Security-Review'>Next</a></p>
-<p><a href=''>Previous</a></p>
+<p><a href='Easy-Way'>Previous</a></p>
 
 
