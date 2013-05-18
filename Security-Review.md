@@ -23,3 +23,6 @@ You can make this situation safer if you learn the details of obtaining a certif
 
 To be fair to the home automation vendors that have setup websites to support their products, I must mention that the ones I am aware of have, in fact, acquired signed certificates such that the MTM browser attack I describe here requires no special end-user training to avoid. All the user had to do is never override a security warning and the MTM will be defeated. In our self-signed world, the user must override that same warning exactly once, only on a known-good connection, and never do so again.
 
+<p><a href='Configuration-Details'>Next</a></p>
+<p><a href='Diysha-for-TurnKeyLinux'>Previous</a></p>
+
