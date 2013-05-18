@@ -12,6 +12,5 @@ After making changes click the Save button, but the changes do not take effect u
 Scroll to the bottom of the view and click the Reboot button.
 <p align='center'><img alt='diysha webmin7' src='InstallScreens/webmin7.gif'/></p>
 
-
-<p><a href=''>Next</a></p>
+<p><a href='Router-Setup'>Next</a></p>
 <p><a href='Security-Review'>Previous</a></p>
