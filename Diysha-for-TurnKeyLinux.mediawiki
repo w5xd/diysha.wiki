@@ -6,7 +6,7 @@ The username is <code>root</code> and the password is what you set when you crea
 and then press ENTER.
 </p>
 <p align='center'><img alt='diysha command01' src='InstallScreens/command01.gif'/></p>
-It does part of the installation, including generating a private key for your https connections. It also generates what is called self-signed certificate, also for https connections. Web browsers are designed to complain when they connect to https with self-signed. But when I am installing an automation system for my house, I don't really care whether anyone else trusts that my certificate is any good.
+It does part of the installation, including generating a private key for your https connections. It also generates what is called a self-signed certificate, also needed for https connections. Web browsers are designed to complain when they connect to https with self-signed certificates. But when I am installing an automation system for my house, I don't really care whether anyone else trusts that my certificate is any good. However, this requires end users to be more careful to avoid revealing their credentials. More on that later.
 
 Then it prompts you for a username and password pair that will be required for any internet login onto your home automation web page. This name and password are completely separate from any other username and passwords you might have. <i>This username/password pair is important</i>. Once we allow internet connections into this virtual machine, anyone that has, or can guess, this username/password pair will be able to access your home automation system!.
 
