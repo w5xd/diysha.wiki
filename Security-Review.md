@@ -21,6 +21,8 @@ If you really, really want to be able to connect to your home automation system 
 
 You can make this situation safer if you learn the details of obtaining a certificate from an approved certificate signing authority. The openssl website, among others, has details. If you obtain a signed certificate and install it instead of homeautomation.cert, then browsers connecting to your home automation site will never put up any complaints, <i>except</i> when there is a man in the middle. You either have to accept the risk of a self-signed certificate and the possibility of a user being tricked by an MTM, or you have to go through the trouble of obtaining a signed certificate. You can also periodically change the passwords in the htusers file in diysha, which means that any MTM that used to be able to access won't be able to again until he tricks another user.
 
+For a more lengthy and technical discussion of MTM attacks, see <a href='https://www.grc.com/fingerprints.htm'>Gibson Research</a>.
+
 To be fair to the home automation vendors that have setup websites to support their products, I must mention that the ones I am aware of have, in fact, acquired signed certificates such that the MTM browser attack I describe here requires no special end-user training to avoid. All the user had to do is never override a security warning and the MTM will be defeated. In our self-signed world, the user must override that same warning exactly once, only on a known-good connection, and never do so again.
 
 <p><a href='Configuration-Details'>Next</a></p>
