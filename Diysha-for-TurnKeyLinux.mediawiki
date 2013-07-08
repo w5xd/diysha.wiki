@@ -23,7 +23,7 @@ It will likely warn you about security issues. Continue. And it will ask you for
 MyWebUsersPassword</pre>
 This is what your web browser should show.
 <p align='center'><img alt='diysha HaWeb01' src='InstallScreens/HaWeb01.gif'/></p>
-Before going into the configuration to match your home's hardware, let's take a break and consider the security situation
+Most of the pages will have errors in them because the HouseConfiguration.ini in the installation names hardware that likely does not appear in your house. Before going into the configuration to match your home's hardware, let's take a break and consider the security situation
 
 <p><a href='Security-Review'>Next</a></p>
 <p><a href='Easy-Way'>Previous</a></p>
