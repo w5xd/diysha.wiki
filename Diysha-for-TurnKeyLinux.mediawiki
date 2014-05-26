@@ -5,24 +5,24 @@ The username is <code>root</code> and the password is what you set when you crea
 <pre>diysha/turnkeylinux/InstallDiysha</pre>
 and then press ENTER.
 </p>
-<p align='center'><img alt='diysha command01' src='InstallScreens/command01.gif'/></p>
+<p align='center'><img alt='diysha command01' src='installScreens/command01.gif'/></p>
 The script begins by doing part of the installation, including generating a private key for your https connections. It generates what is called a self-signed certificate, also needed for https connections. Web browsers are designed to complain when they connect to https with self-signed certificates. But when I am installing an automation system for my house, I don't really care whether anyone else trusts that my certificate is any good. However, this requires end users to be more careful to avoid revealing their credentials. More on that later.
 
 Then it prompts you for a username and password pair that will be required for any internet login onto your home automation web page. This name and password are completely separate from any other username and passwords you might have. <i>This username/password pair is important</i>. Once we allow internet connections into this virtual machine, anyone that has, or can guess, this username/password pair will be able to access your home automation system!.
 
 It then reminds you that the time zone setting of the Linux install must match that of the wi-fi thermostat clock will be monitoring. Type ENTER to continue.
-<p align='center'><img alt='diysha command02' src='InstallScreens/command02.gif'/></p>
+<p align='center'><img alt='diysha command02' src='installScreens/command02.gif'/></p>
 Depending on your browser settings, the next screen may be a bit hard to read, but your purpose is to use arrow and tab keys and ENTER to tell the system what time zone your wi-fi thermostat clock is in.
-<p align='center'><img alt='diysha command03' src='InstallScreens/command03.gif'/></p>
+<p align='center'><img alt='diysha command03' src='installScreens/command03.gif'/></p>
 When you get to the <OK> prompt and type ENTER, the Linux virtual machine will reboot.
-<p align='center'><img alt='diysha command04' src='InstallScreens/command04.gif'/></p>
+<p align='center'><img alt='diysha command04' src='installScreens/command04.gif'/></p>
 Now you can (at long last) test that you have a webserver running with the diysha components installed. On your web browser, go to the same IP as you have been using, but this time with no port number. On my system, it is this:
 <pre>https://192.168.1.104</pre>
 It will likely warn you about security issues. Continue. And it will ask you for the username and password you entered above. In my screen dump above, I had entered
 <pre>MyWebUser
 MyWebUsersPassword</pre>
 This is what your web browser should show.
-<p align='center'><img alt='diysha HaWeb01' src='InstallScreens/HaWeb01.gif'/></p>
+<p align='center'><img alt='diysha HaWeb01' src='installScreens/HaWeb01.gif'/></p>
 Most of the pages will have errors in them because the HouseConfiguration.ini in the installation names hardware that likely does not appear in your house. Before going into the configuration to match your home's hardware, let's take a break and consider the security situation
 
 <p><a href='Security-Review'>Next</a></p>
