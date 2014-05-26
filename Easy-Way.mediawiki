@@ -8,7 +8,7 @@ This Easy Way requires that you install only one software package directly on yo
 The Easy Way is to download a pre-configured virtual disk that has Linux already installed on it, but without any extras that we don't need. The smallest package that meets these requirement is the <a href='http://turnkeylinux.org/core'> turnkeylinux core</a> product. You can click the "160MB VM" link on that turnkeylinux page, or download the virtual disk from <a href='http://www.turnkeylinux.org/download?file=turnkey-core-12.0-squeeze-x86-vmdk.zip'>here</a>. The zip file download is roughly 160MB and contains the virtual disk image, turnkey-core-12.0-squeeze-x86.vmdk which is compatible with VirtualBox. None of the other files in the zip archive are useful to VirtualBox. That vmdk file unpacks to 529MB, but you must have a disk with about 2000MB free for it. Getting the rest of the diysha prerequisites into that virtual machine will require at least 1500MB. For the purpose of this demonstration, I chose to unzip just the vmdk file and I renamed it to <code>turnkey-core-12.0-squeeze-x86_diysha.vmdk</code>.
 <h3>Creating the virtual machine for diysha</h3>
 Click the "New" button in VirtualBox and fill in the screen this way. Then click Next.
-<p align='center'><img alt='diysha vm1' src='InstallScreens/vboxHa1.gif'/></p>
+<p align='center'><img alt='diysha vm1' src='installScreens/vboxHa1.gif'/></p>
 Change the memory setting to 512 and click Next. Why 512? The default proposed by VirtualBox seemed a little low to me. Your mileage may vary. 
 <p align='center'><img alt='diysha vm2' src='InstallScreens/vboxHa2.gif'/></p>
 Change to "Do not add a virtual hard drive" and click Create. It will give you a warning about no hard drive. Click OK.
