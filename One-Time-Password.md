@@ -12,6 +12,7 @@ To support this one time password on your diysha apache installation, you'll nee
 <pre>apachectl -k stop
 ln -s /etc/apache2/mods-available/authn_otp.load /etc/apache2/mods-enabled/</pre>
 which first stops the running apache web server, and then enables loading of the OTP apache module.
-
+Now add the string you got from your username to the file htotpusers this way:
+<pre>echo "HOTP/T30 Rumplestiltskin - 6E6372F58581B5A5FE84" >> /var/HomeAutomation/httpd/conf/htotpusers </pre>
 <p><a href='Security-Review'>Next</a><p>
 <p><a href='Diysha-for-TurnKeyLinux'>Previous</a></p>
