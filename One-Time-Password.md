@@ -8,9 +8,10 @@ The Site Name and User Name do not have to conform to any external rules--just u
 <p align='center'><img alt='diysha otp02' src='installScreens/otp02.gif'/></p>
 To generate a one-time-password from my android phone, I use <a href='https://play.google.com/store/apps/details?id=org.fedorahosted.freeotp'>FreeOTP</a>. All you need, however, is a password generated  (per the <a href='https://code.google.com/p/mod-authn-otp/'>mod_authn_otp</a> documentation) via the <a href='http://en.wikipedia.org/wiki/HOTP'>HOTP/OATH</a> algorithm defined in <a href='http://www.ietf.org/rfc/rfc4226.txt'>RFC 4226</a>.
 
-To support this one time password on your diysha apache installation, you'll need to login to the Web shell on your turnkeylinux install. On my system, it is here: https://192.168.1.102:12320. I login as "root" and with the username I choose when I first booted the turnkeylinux core install. Then type in the command:
-<pre>apachectl -k stop</pre>
-which stops the running apache web server. We're going to change its configuration to use one-time-password module.
+To support this one time password on your diysha apache installation, you'll need to login to the Web shell on your turnkeylinux install. On my system, it is here: https://192.168.1.102:12320. I login as "root" and with the username I choose when I first booted the turnkeylinux core install. Then type in the commands:
+<pre>apachectl -k stop
+ln -s /etc/apache2/mods-available/authn_otp.load /etc/apache2/mods-enabled/</pre>
+which first stops the running apache web server, and then enables loading of the OTP apache module.
 
 <p><a href='Security-Review'>Next</a><p>
 <p><a href='Diysha-for-TurnKeyLinux'>Previous</a></p>
