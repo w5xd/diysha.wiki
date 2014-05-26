@@ -2,11 +2,11 @@ The diysha webserver is configured to access the particular hardware in your hom
 Here is how you edit the diysha configuration for your own installation. Browse to the webmin URL as you have before.
 <pre>https://192.168.1.104:12321</pre>
 Use the Tools menu and select File Manager. 
-<p align='center'><img alt='diysha Configure01' src='InstallScreens/Configure01.gif'/></p>
+<p align='center'><img alt='diysha Configure01' src='installScreens/Configure01.gif'/></p>
 Browse to /var/HomeAutomation/HouseConfiguration.ini file. Highlight it, and then click the "Edit" icon to bring up an editor.
-<p align='center'><img alt='diysha Configure01' src='InstallScreens/Configure02.gif'/></p>
+<p align='center'><img alt='diysha Configure01' src='installScreens/Configure02.gif'/></p>
 Here are the as-shipped settings of HouseConfiguration.ini
-<p align='center'><img alt='diysha Configure01' src='InstallScreens/Configure03.gif'/></p>
+<p align='center'><img alt='diysha Configure01' src='installScreens/Configure03.gif'/></p>
 <p>
 This configuration file is used by the various diysha components plugged into the web server in order for them to deal with the specific hardware in your automation setup. The kinds of hardware it can control are <ol>
 <li>A wi-fi controller thermostat using the <a ref='http://www.radiothermostat.com>radiothermostat.com'> </a> api.
@@ -27,9 +27,9 @@ Substitute the actual address of your switch instead of 11.22.33, and substitute
 </p><p>One other important note is that insteon scenes and groups linked in this way can only be turned "on" and "off" and the linked devices will go to the states set when you created the links. If you, for example, use the diysha web site to command a particular dimmer to 0 or to 255 (full on), then diysha will use the insteon group command such that all devices in the scene respond. But if you command that dimmer to some other number, from 1 to 254, then diysha sends a direct command just to the dimmer, and the linked devices do not change state to match. The diysha "schedule=inside" activation generally sends randomly generated brightness to dimmers, and activation on that schedule generally does not activate linked devices. Instead, you must individually name the devices to be scheduled. On the other hand, the diysha "schedule=outside" setting randomizes only the time of day and sends "on" and "off" commands to the groups.
 </p>
 <p>After making changes click the Save button, but the changes do not take effect until the next time apache starts. You can restart apache easily by rebooting the entire virtual machine. Use the System Menu/ Bootup and Shutdown.</p>
-<p align='center'><img alt='diysha webmin6' src='InstallScreens/webmin6.gif'/></p>
+<p align='center'><img alt='diysha webmin6' src='installScreens/webmin6.gif'/></p>
 Scroll to the bottom of the view and click the Reboot button.
-<p align='center'><img alt='diysha webmin7' src='InstallScreens/webmin7.gif'/></p>
+<p align='center'><img alt='diysha webmin7' src='installScreens/webmin7.gif'/></p>
 
 <p><a href='Router-Setup'>Next</a></p>
 <p><a href='Security-Review'>Previous</a></p>

@@ -4,11 +4,11 @@ The final step is to expose the apache server running diysha to the internet via
 
 <p>You can see in this screen shot that my router has 192.168.1.104 available as a "PC Name" for accepting rules. In my particular installation, this is a VirtualBox virtual machine using the networkig "Bridged Adapter" setting. There is no actual PC at that address in my home network, but the way VirtualBox implements Bridged Adapter makes it appear to my router as if it were separate.</p>
 
-<p align='center'><img alt='diysha router2' src='InstallScreens/router2.gif'/></p>
+<p align='center'><img alt='diysha router2' src='installScreens/router2.gif'/></p>
 
 This is what the rule looks like. Note that port 22 is not required by diysha. It allows remote secure shell login, and is useful only if you want to remotely login and make configuration changes to diysha itself. Only port 443 is required for diysha. 
 
-<p align='center'><img alt='diysha router' src='InstallScreens/router.gif'/></p>
+<p align='center'><img alt='diysha router' src='installScreens/router.gif'/></p>
 
 
 <p><a href='Configuration-Details'>Previous</a></p>
