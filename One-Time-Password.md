@@ -19,5 +19,6 @@ The <b>echo</b> command with the <b>&gt;&gt;</b> redirection appends the line to
 <pre>apachectl -k start</pre>
 Here is what the screen looks like:
 <p align='center'><img alt='diysha otp01' src='installScreens/otp03.gif'/></p>
+Now when you browse to your web page, you'll have to run your OTP generator on your smartphone (FreeOTP in my case) and type that password.
 <p><a href='Security-Review'>Next</a><p>
 <p><a href='Diysha-for-TurnKeyLinux'>Previous</a></p>
