@@ -15,5 +15,9 @@ which first stops the running apache web server, and then enables loading of the
 Now add the string you got from your username to the file htotpusers this way:
 <pre>echo "<b>HOTP/T30 Rumplestiltskin - 6E6372F58581B5A5FE84</b>" >> /var/HomeAutomation/httpd/conf/htotpusers </pre>
 The <b>echo</b> command with the <b>&gt;&gt;</b> redirection appends the line to the htotpusers file that the diysha installation uses. There are more options you can put in the htotpusers file. See the mod_authn_otp module for how include both a PIN and an one-time-password.
+<p>Now restart the apache web server.</p>
+<pre>apachectl -k start</pre>
+Here is what the screen looks like:
+<p align='center'><img alt='diysha otp01' src='installScreens/otp03.gif'/></p>
 <p><a href='Security-Review'>Next</a><p>
 <p><a href='Diysha-for-TurnKeyLinux'>Previous</a></p>
