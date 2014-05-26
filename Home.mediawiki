@@ -8,6 +8,7 @@ I am simply not willing to provide any vendor with that much information about m
 <a href='wiki/Getting-Started/'>Getting Started</a><br/>
 <a href='wiki/Easy-Way'>Easy Way</a><br/>
 <a href='wiki/Diysha-for-TurnKeyLinux'>Diysha for TurnKeyLinux </a><br/>
+<a href='wiki/One-Time-Password'>One Time Password</a><br/>
 <a href='wiki/Security-Review'>Security Review </a><br/>
 <a href='wiki/Configuration-Details'>Configuration Details </a><br/>
 <a href='wiki/Router-Setup'>Router Setup</a><br/>
