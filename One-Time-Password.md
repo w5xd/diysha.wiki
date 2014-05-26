@@ -2,5 +2,9 @@ The HTTP Basic authentication setup by the InstallDiysha script has the security
 
 There is freely-downloadable software that you can use to upgrade your website security to use one-time-password authentication. The diysha scripts already download, build and install the necessary mod_authn_otp into the turnkeylinux installation. If you prefer to do it yourself, the module is available here: <a href='https://code.google.com/p/mod-authn-otp/'>https://code.google.com/p/mod-authn-otp/</a>.
 
+Rather than document the details of how to generate one-time-passwords, I refer you to this excellent one-page description of how to do so: <a href='https://www.cnysupport.com/index.php/free-stuff/using-google-authenticator-with-apache-mod_authn_otp'>https://www.cnysupport.com/index.php/free-stuff/using-google-authenticator-with-apache-mod_authn_otp</a>. 
+<p></p>
+The Site Name and User Name do not have to conform to any external rules--just use a URL that makes sense for your diysha installation, and a user name for your user.
+
 <p><a href='Security-Review'>Next</a><p>
 <p><a href='Diysha-for-TurnKeyLinux'>Previous</a></p>
