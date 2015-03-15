@@ -12,3 +12,4 @@ This is what the rule looks like. Note that port 22 is not required by diysha. I
 
 
 <p><a href='Configuration-Details'>Previous</a></p>
+<p><a href='Webcam-Support'>Next</a></p>
