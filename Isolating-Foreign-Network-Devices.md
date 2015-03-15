@@ -29,7 +29,6 @@ That is, if your main IP interface IP address is 10.0.0.5 then use 10.1.0.5 for 
 </p>
 <h3>A problem with webcam NTP</h3>
 Webcams put nice time-stamps on their recorded video, but they have to know what time it is. You can run an NTP (network time protocol) server on your always-on PC and, on the webcam setup, again use that same wifi/hostapd IP address for the webcam NTP IP. But I had one webcam that does not accept a numeric IP address on its NTP setup. It insisted on a selection from among a few well-known NTP servers like time.windows.com and time.nist.gov, etc. My wifi/hostapd network is setup for the specific reason to prevent the webcam from communicating beyond the always-on PC. While it is possible to setup a firewall that routes specific requests using all kinds of selection criteria (e.g. see the linux firewall program <a href='http://github.com/ktsaou/firehol'>firehol</a>) a safer solution is to setup a dns server on the always-on PC that accepts a DNS lookup for, say, time.nist.gov, and, instead of returning that site's global IP address, just return the wifi/hostapd device IP. I used <a href='http://www.thekelleys.org.uk/dnsmasq/doc.html'>dnsmasq</a> for this purpose. The setup for dnsmasq is so simple I present it verbatim here from my /etc/dnsmasq.conf:
-<p>
 <code><pre>
 # dnsmasq configuration
 # This is for home automation dns only on one interface
@@ -46,7 +45,6 @@ log-queries
 log-facility=/var/log/dnsmasq.log
 </pre>
 <code>
-</p>
 <p>I added a reboot command using crontab -e: <code>@reboot /usr/sbin/dnsmasq</code> and that is enough to make my wlan0 interface look enough like time.nist.gov that my webcams will set their time without actually having any internet access.
 </p>
 <p><a href='Always-Available-Server'>Previous</a></p>
