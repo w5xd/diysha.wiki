@@ -11,4 +11,4 @@ You must configure VirtualBox on the host to share some directory with the virtu
 At this point, the virtual machine can access files on the host. Recognize that this is another security hole.
 </p>
 
-<a href='wiki/Always-Available-Server'>Next</a><br/>
+<a href='Always-Available-Server'>Next</a><br/>
