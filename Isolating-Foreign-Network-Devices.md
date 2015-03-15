@@ -15,3 +15,4 @@ Its not obvious from the documentation that "dual band" means "either/or" 2.4G/5
 
 <h3>network and net mask</h3>
 This page is not intended to be a tutorial on TCP/IP v4 routing. But we have the always-on PC set up with two network cards running concurrently. Making that work properly requires more than basic knowledge of TCP/IP routing. The TCP/IP standard has sufficient flexibility to make this work in many different ways, but, unfortunately, also sufficient flexibility that its easy to configure the always-on PC such that no network operates at all.
+<p><a href='Always-Available-Server'>Previous</a></p>
