@@ -45,7 +45,7 @@ no-dhcp-interface=wlan0
 log-queries
 log-facility=/var/log/dnsmasq.log
 </pre>
-<code>
+</code>
 <p>I added a reboot command using crontab -e: <code>@reboot /usr/sbin/dnsmasq</code> and that is enough to make my wlan0 interface look enough like time.nist.gov that my webcams will set their time without actually having any internet access.
 </p>
 <p><a href='Always-Available-Server'>Previous</a></p>
