@@ -34,10 +34,12 @@ Webcams put nice time-stamps on their recorded video, but they have to know what
 # dnsmasq configuration
 # This is for home automation dns only on one interface
 no-hosts
-listen-address=10.0.0.67
+# only provide DNS on the wifi/hostapd network--nowhere else
+listen-address=10.1.0.5
 bogus-priv
 no-resolv
 no-poll
+# lie about time.nist.gov: tell callers we are 
 address=/time.nist.gov/10.1.0.5
 no-dhcp-interface=wlan0
 log-queries
