@@ -33,18 +33,19 @@ Webcams put nice time-stamps on their recorded video, but they have to know what
 <code><pre>
 # dnsmasq configuration
 # This is for home automation dns only on one interface
-
 no-hosts
 listen-address=10.0.0.67
 bogus-priv
 no-resolv
 no-poll
-address=/time.nist.gov/10.0.0.67
+address=/time.nist.gov/10.1.0.5
 no-dhcp-interface=wlan0
 log-queries
 log-facility=/var/log/dnsmasq.log
 </pre>
 <code>
+</p>
+<p>I added a reboot command using crontab -e: <code>@reboot /usr/sbin/dnsmasq</code> and that is enough to make my wlan0 interface look enough like time.nist.gov that my webcams will set their time without actually having any internet access.
 </p>
 <p><a href='Always-Available-Server'>Previous</a></p>
 
