@@ -37,10 +37,10 @@ We'll clone the dishya git archive into the virtual machine. You can use the tur
 <p align='center'><img alt='diysha webmin1' src='installScreens/webmin1.gif'/></p>
 Then it asks you for the root password you set earlier.
 <p align='center'><img alt='diysha webmin2' src='installScreens/webmin2.gif'/></p>
-Clone the git archive using these two commands:
-<pre><code>
+Clone the git archive using this command:
+<code>
 git clone https://github.com/w5xd/diysha.git /var/diysha
-</code></pre>
+</code>
 <p align='center'><img alt='diysha webmin5' src='installScreens/webmin5.gif'/></p>
 <p>Now you have  third security decision to make. You just downloaded executable files from this website. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decide whether to trust them with that access. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then, use the Tools menu to select Command Shell. Then type in 
 <code>cd /var/diysha/turnkeylinux</code> and click Execute Command.
