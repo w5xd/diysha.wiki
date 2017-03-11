@@ -5,34 +5,27 @@
 <h3>VirtualBox</h3>
 This Easy Way requires that you install only one software package directly on your PC: <a href='https://www.virtualbox.org/wiki/Downloads'>VirtualBox</a>. Click the link and download and install the one appropriate for your operating system. Its about 100MB to download. VirtualBox also has an "Extension Pack" that is not required by diysha, but has some features you may want so you should install it when VirtualBox offers to install it. The list of platforms supported by VirtualBox is <a href='https://www.virtualbox.org/wiki/End-user_documentation'>here</a>. You can launch VirtualBox, but we're not quite ready to use it yet. It will look like this. <p align='center'><img alt='vbox screen' src='installScreens/vbox1.gif'/></p>
 <h3>TurnkeyLinux</h3>
-The Easy Way is to download a pre-configured virtual disk that has Linux already installed on it, but without any extras that we don't need. The smallest package that meets these requirement is the <a href='http://turnkeylinux.org/core'> turnkeylinux core</a> product. You can click the "160MB VM" link on that turnkeylinux page, or download the virtual disk from <a href='http://www.turnkeylinux.org/download?file=turnkey-core-12.0-squeeze-x86-vmdk.zip'>here</a>. The zip file download is roughly 160MB and contains the virtual disk image, turnkey-core-12.0-squeeze-x86.vmdk which is compatible with VirtualBox. None of the other files in the zip archive are useful to VirtualBox. That vmdk file unpacks to 529MB, but you must have a disk with about 2000MB free for it. Getting the rest of the diysha prerequisites into that virtual machine will require at least 1500MB. For the purpose of this demonstration, I chose to unzip just the vmdk file and I renamed it to <code>turnkey-core-12.0-squeeze-x86_diysha.vmdk</code>.
+The Easy Way is to download a pre-configured virtual disk that has Linux already installed on it, but without any extras that we don't need. A small package that meets these requirement is the <a href='http://turnkeylinux.org/core'> turnkeylinux core</a> product. You can click the "250 MB VM" link on that turnkeylinux page, or download the virtual disk from <p><a href='https://www.turnkeylinux.org/download?file=turnkey-core-14.1-jessie-amd64.ova'><code>https://www.turnkeylinux.org/download?file=turnkey-core-14.1-jessie-amd64.ova</code></a></p> The ova file can be imported VirtualBox. Have a disk with about 2000MB free for it. Getting the rest of the diysha prerequisites into that virtual machine will expand to at least 1500MB.
 <h3>Creating the virtual machine for diysha</h3>
-Click the "New" button in VirtualBox and fill in the screen this way. Then click Next.
-<p align='center'><img alt='diysha vm1' src='installScreens/vboxHa1.gif'/></p>
-Change the memory setting to 512 and click Next. Why 512? The default proposed by VirtualBox seemed a little low to me. Your mileage may vary. 
-<p align='center'><img alt='diysha vm2' src='installScreens/vboxHa2.gif'/></p>
-Change to "Do not add a virtual hard drive" and click Create. It will give you a warning about no hard drive. Click OK.
-<p align='center'><img alt='diysha vm3' src='installScreens/vboxHa3.gif'/></p>
+Click the "File/Import" button in VirtualBox and fill in the screen this way. I recommend a couple 
+of changes to the defaults as shown in the final screen. Then click Import.
+<p align='center'><img alt='diysha vm1' src='installScreens/vboxImport.gif'/></p>
+<p align='center'><img alt='diysha vm2' src='installScreens/vboxImport2.gif'/></p>
+<p align='center'><img alt='diysha vm3' src='installScreens/vboxImport3.gif'/></p>
 Now you have VirtualBox that looks like this.
 <p align='center'><img alt='diysha vm4' src='installScreens/vboxHa4.gif'/></p>
-We need to make some changes the wizard did not setup correctly for diysha. Make sure the diysha machine is highlighted in the left column, and then click on the "General" tab on the right until you get to this screen.
-<p align='center'><img alt='diysha vm5' src='installScreens/vboxHa5.gif'/></p>
-There is nothing in the General section that must be changed for diysha, so we continue to the System section. On the System section, turn off the Floppy, move the Hard Disk up in the Boot Order before the CD, and turn OFF the "Enable absolute pointing device". The Processor and Acceleration tabs have settings that need not be changed.
-<p align='center'><img alt='diysha vm6' src='installScreens/vboxHa6.gif'/></p>
-No changes need be made in the Display section, so click on Storage. Find the Add Hard Disk button as in this picture, and then use left mouse button to click it.
-<p align='center'><img alt='diysha vm7' src='installScreens/vboxHa7.gif'/></p>
-Choose Existing Disk
-<p align='center'><img alt='diysha vm8' src='installScreens/vboxHa8.gif'/></p>
-Browse to the vmdk file you unzipped from turnkeylinux core and select it. You should see this screen.
+We need to make some changes the wizard did not setup completely for diysha. Make sure the diysha machine is highlighted in the left column, and then click on the "Audio" tab on the right until you get to this screen.
 <p align='center'><img alt='diysha vm9' src='installScreens/vboxHa9.gif'/></p>
 In the Audio section you can disable Audio support (diysha won't need it). And continue to the Network section. You must change the "Attached to" to <a href='https://www.virtualbox.org/manual/ch06.html#idp18870224'>Bridged Adapter</a>. The Bridged Adapter setting means that the Linux we downloaded from turnkeylinux has complete access to the same network as your PC (the "host" in the language of VirtualBox). There is a security risk here. Your PC is protected by VirutalBox from access to your PC's disk, but your home network is open for turnkeylinux to do anything. Proceed only if you decide to trust it. 
 <p align='center'><img alt='diysha vm10' src='installScreens/vboxHa10.gif'/></p>
-Continue to the Serial Ports section. You must Enable Serial Port for COM1, set it to Host Device, and the "Port/File Path" must be the serial port of your installed insteon PLM modem. (The USB versions of the modem show up as serial ports when you plug them in and install drivers.) For this picture, I was running Windows, and the PLM was on COM6.
+Continue to the Serial Ports section. For the insteon PLM modem you Enable Serial Port for COM1, set it to Host Device, and the "Port/File Path" is the serial port of your PLM. (The USB versions of the modem show up as serial ports when you plug them in and install drivers.) For this picture, I was running Windows, and the PLM was on COM6.
 <p align='center'><img alt='diysha vm11' src='installScreens/vboxHa11.gif'/></p>
 No more changes are needed in the Virtual Machine, so click OK, which takes you back to the main VirtualBox Manager window. You can start the virtual machine for the first time. <b>There is one thing you need to know before starting the VirtualMachine for the first time:</b> VirtualBox will capture your mouse into its screen. If you think your mouse is "hung" or "lost", then press the CTRL key on the RIGHT side of your keyboard to get your mouse back! If all goes well, TurnKey linux will boot up in the virtual machine and ask you to set the root password (and take over your mouse). <i>This password is important.</i> This virtual machine is the one that will be exposed to raw and wild internet and must be secured against intruders.
 <p align='center'><img alt='diysha tk1' src='installScreens/tk1.gif'/></p>
-It will ask you to confirm, and then take you to the Hub Services screen. I recommend you SKIP by typing the TAB key twice, and then ENTER.
+It will ask you to confirm, and then take you to the Hub Services screen. I recommend you defer by typing ENTER.
 <p align='center'><img alt='diysha tk2' src='installScreens/tk2.gif'/></p>
+It will ask you to confirm, and then take you to the Notifications screen. I recommend you defer by typing TAB to SKIP and ENTER.
+<p align='center'><img alt='diysha tk25' src='installScreens/tk25.gif'/></p>
 It offers to do security updates now. We will do them later down this page, so type TAB once to highlight SKIP, and then ENTER.
 <p align='center'><img alt='diysha tk3' src='installScreens/tk3.gif'/></p>
 Which takes you to this screen.
@@ -40,22 +33,26 @@ Which takes you to this screen.
 I have assumed up to this point you are running this virtual machine on a home network where you have a cable router or dsl router that connects your home to the internet. Such a router has a DHCP service installed, which is how the TurnKey Linux virtual machine acquired the address 192.168.1.104 in my home network. Your addresses will almost certainly be different from mine. We have a running virtual machine now. We can start installing the rest of the components needed for diysha.
 
 <h3>The Other Prequisites</h3>
-The dishya git archive has a script designed to download all its required prerequisites into a turnkeylinux core installation. You can use the turnkeylinux webmin application to make that happen. Bring up a browser window and type in the "Webmin:" address your Configuration Console gave you. In my case, it was <pre>https://192.168.1.104:12321</pre>Don't leave off the "s" or the 12321 part. I was running FireFox for this demo, which gave the following warning. Your browser should give a similar warning.
+We'll clone the dishya git archive into the virtual machine. You can use the turnkeylinux webmin application to make that happen. Bring up a browser window and type in the "Webmin:" address your Configuration Console gave you. In my case, it was <pre>https://192.168.1.104:12321</pre>Don't leave off the "s" or the 12321 part. I was running FireFox for this demo, which gave the following warning. Your browser should give a similar warning.
 <p align='center'><img alt='diysha webmin1' src='installScreens/webmin1.gif'/></p>
 Then it asks you for the root password you set earlier.
 <p align='center'><img alt='diysha webmin2' src='installScreens/webmin2.gif'/></p>
-And finally you get to the webmin screen. Find the "Tools" menu and pull it down and click Upload and Download.
-<p align='center'><img alt='diysha webmin3' src='installScreens/webmin3.gif'/></p>
-Now type in (or cut and paste from this window into your webmin window) the following two URLs:<br/>
-<code>http://raw.github.com/w5xd/diysha/master/turnkeylinux/HaPrerequisites</code><br/>
-<code>http://raw.github.com/w5xd/diysha/master/turnkeylinux/run_prereq.sh</code><br>
-Type in "<b>root</b>" under Directory so your screen looks like this, and then click "Download URLs".
-It will download the two files into /root.
-<p align='center'><img alt='diysha webmin4' src='installScreens/webmin4.gif'/></p>
-<p>Now you have  third security decision to make. Those two files you just downloaded from this website are executable. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decide whether to trust them with that access. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then, use the Tools menu to select Command Shell. Then type in <code>source run_prereq.sh</code>and click Execute Command.</p>
+Clone the git archive using these two commands:
+<code>
+git clone https://github.com/w5xd/diysha.git /var/diysha
+</code>
 <p align='center'><img alt='diysha webmin5' src='installScreens/webmin5.gif'/></p>
-It should switch to a screen that says, "Update and upgrade script is launched". It will take a while to download the various items it needs, and it also compiles and installs a significant amount of software, expanding the vmdk file out to about 1700MB. </p>
-<p>Have patience at this point. The webmin window you used to start the install might quit working. That is OK. You will know the script has completed when the Linux virtual machine reboots. If you want to monitor its progress, you can use the "Command Shell" to execute this command: <code>tail -n 20 HaPrerequisites.log</code> but be aware that the script upgrades the webmin application which sometimes prevents the Command Shell from working again until after the reboot. You will recognize the reboot by watching the Oracel VM VirtualBox window. After the reboot, the webmin should work again on port 12321, and you might notice a new version number if you browse to it.
+<p>Now you have  third security decision to make. You just downloaded executable files from this website. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decide whether to trust them with that access. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then, use the Tools menu to select Command Shell. Then type in 
+<code>cd /var/diysha/turnkeylinux</code> and click Execute Command.
+Then<code>
+sh run_prereq.sh</code>
+and click Execute Command. </p>
+<p align = 'center'><img alt='webmin6' src='installScreens/webmin6.gif'/></p>
+To see what is happening:<code>
+tail -n 100 HaPrerequisites.log</code> and then Execute. Repeat as desired.
+</p><p align = 'center'><img alt='webmin7' src='installScreens/webmin7.gif'/></p>
+It will take a while to download the various items it needs, and it also compiles and installs a significant amount of software, expanding the vmdk file out to about 1700MB. </p>
+<p>Have patience at this point. The webmin window you used to start the install might quit working. That is OK. You will know the script has completed when the Linux virtual machine reboots.Be aware that the script might upgrade the webmin application which sometimes prevents the Command Shell from working again until after the reboot. You will recognize the reboot by watching the Oracel VM VirtualBox window. After the reboot, the webmin should work again on port 12321, and you might notice a new version number if you browse to it.
 <p>Once rebooted, if all went well, the prerequisites for the diysha product are now installed. The turnkeylinux virtual machine is running on your network, and is accessible from, say, browsers running inside your home network. It should not yet be visible to the internet outside, although that is a function of your router setup and not of this virtual machine.</p>
 <p><a href='Diysha-for-TurnKeyLinux'>Next</a></p>
 <p><a href='Getting-Started'>Previous</a></p>

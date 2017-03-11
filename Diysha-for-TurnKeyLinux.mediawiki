@@ -1,9 +1,9 @@
 <p>Given a TurnKeyLinux core upgraded with the software prerequisites for diysha, here is how to get diysha installed. Note that these instructions are designed <i><b>only</b></i> for the turnkeylinux install for diysha from <a href='Easy-Way'>here</a>.</p>
 <p>
 With the diysha virtual machine already running in VirtualBox, bring up a browser and go to the "Web shell:" URL it puts on its console when it finishes bootup. In my example, it is <pre>https://192.168.1.104:12320</pre>
-The username is <code>root</code> and the password is what you set when you created the virtual machine. Once logged in, you type in this command:
-<pre>diysha/turnkeylinux/InstallDiysha</pre>
-and then press ENTER.
+The username is <code>root</code> and the password is what you set when you created the virtual machine. Once logged in, you type in these commands:
+<pre>cd /var
+diysha/turnkeylinux/InstallDiysha</pre>
 </p>
 <p align='center'><img alt='diysha command01' src='installScreens/command01.gif'/></p>
 The script begins by doing part of the installation, including generating a private key for your https connections. It generates what is called a self-signed certificate, also needed for https connections. Web browsers are designed to complain when they connect to https with self-signed certificates. But when I am installing an automation system for my house, I don't really care whether anyone else trusts that my certificate is any good. However, this requires end users to be more careful to avoid revealing their credentials. More on that later.
