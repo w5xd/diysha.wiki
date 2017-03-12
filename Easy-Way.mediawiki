@@ -10,11 +10,15 @@ The Easy Way is to download a pre-configured virtual disk that has Linux already
 Click the "File/Import" button in VirtualBox and fill in the screen this way. I recommend a couple 
 of changes to the defaults as shown in the final screen. Then click Import.
 <p align='center'><img alt='diysha vm1' src='installScreens/vboxImport.gif'/></p>
+<p>Here are the defaults.</p>
 <p align='center'><img alt='diysha vm2' src='installScreens/vboxImport2.gif'/></p>
+<p>To better identify the machine, here are some changes I use.</p>
 <p align='center'><img alt='diysha vm3' src='installScreens/vboxImport3.gif'/></p>
 Now you have VirtualBox that looks like this.
 <p align='center'><img alt='diysha vm4' src='installScreens/vboxHa4.gif'/></p>
-We need to make some changes the wizard did not setup completely for diysha. Make sure the diysha machine is highlighted in the left column, and then click on the "Audio" tab on the right until you get to this screen.
+<p>Some of the imported settings need to be updated for diysha. Click on System and set the Hardware clock to UTC</p>
+<p align='center'><img alt='diysha vm8' src='installScreens/vboxHa8.gif'/></p>
+Then click on the "Audio" tab on the right until you get to this screen.
 <p align='center'><img alt='diysha vm9' src='installScreens/vboxHa9.gif'/></p>
 In the Audio section you can disable Audio support (diysha won't need it). And continue to the Network section. You must change the "Attached to" to <a href='https://www.virtualbox.org/manual/ch06.html#idp18870224'>Bridged Adapter</a>. The Bridged Adapter setting means that the Linux we downloaded from turnkeylinux has complete access to the same network as your PC (the "host" in the language of VirtualBox). There is a security risk here. Your PC is protected by VirutalBox from access to your PC's disk, but your home network is open for turnkeylinux to do anything. Proceed only if you decide to trust it. 
 <p align='center'><img alt='diysha vm10' src='installScreens/vboxHa10.gif'/></p>
@@ -33,24 +37,24 @@ Which takes you to this screen.
 I have assumed up to this point you are running this virtual machine on a home network where you have a cable router or dsl router that connects your home to the internet. Such a router has a DHCP service installed, which is how the TurnKey Linux virtual machine acquired the address 192.168.1.104 in my home network. Your addresses will almost certainly be different from mine. We have a running virtual machine now. We can start installing the rest of the components needed for diysha.
 
 <h3>The Other Prequisites</h3>
-We'll clone the dishya git archive into the virtual machine. You can use the turnkeylinux webmin application to make that happen. Bring up a browser window and type in the "Webmin:" address your Configuration Console gave you. In my case, it was <pre>https://192.168.1.104:12321</pre>Don't leave off the "s" or the 12321 part. I was running FireFox for this demo, which gave the following warning. Your browser should give a similar warning.
-<p align='center'><img alt='diysha webmin1' src='installScreens/webmin1.gif'/></p>
-Then it asks you for the root password you set earlier.
-<p align='center'><img alt='diysha webmin2' src='installScreens/webmin2.gif'/></p>
+We'll clone the dishya git archive into the virtual machine. You can use the turnkeylinux webmin application to make that happen. Bring up a browser window and type in the "Web shell:" address your Configuration Console gave you. In my case, it was <pre>https://10.2.0.33:12320</pre>Don't leave off the "s" or the 12320 part. I was running FireFox for this demo, which gave the following warning. Your browser should give a similar warning. Click OK to continue. (In spite of the dire-looking warning from Firefox, the only security issue at play with this connection is that Firefox cannot verify that your web page connection to your virtual machine is secure. Nobody can see it, yet.)
+<p align='center'><img alt='diysha webshell1' src='installScreens/webshell01.gif'/></p>
+Use the root user name and password you set earlier to login
+<p align='center'><img alt='diysha webshell02' src='installScreens/webshell02.gif'/></p>
+<p align='center'><img alt='diysha webshell03' src='installScreens/webshell03.gif'/></p>
 Clone the git archive using this command:<br/>
 <code>
 git clone https://github.com/w5xd/diysha.git /var/diysha
 </code>
-<p align='center'><img alt='diysha webmin5' src='installScreens/webmin5.gif'/></p>
+<p align='center'><img alt='diysha webshell04' src='installScreens/webshell04.gif'/></p>
 <p>Now you have  third security decision to make. You just downloaded executable files from this website. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decide whether to trust them with that access. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then, use the Tools menu to select Command Shell. Then type in<br/>
 <code>cd /var/diysha/turnkeylinux</code><br/>
 and click Execute Command. Then<br/><code>
 sh run_prereq.sh</code><br/>
 and click Execute Command. </p>
-<p align = 'center'><img alt='webmin6' src='installScreens/webmin6.gif'/></p>
+<p align = 'center'><img alt='webshell05' src='installScreens/webshell05.gif'/></p>
 To see what is happening:<br/><code>
-tail -n 100 HaPrerequisites.log</code> and then Execute. Repeat as desired.
-</p><p align = 'center'><img alt='webmin7' src='installScreens/webmin7.gif'/></p>
+tail -5 HaPrerequisites.log</code>.
 It will take a while to download the various items it needs, and it also compiles and installs a significant amount of software, expanding the vmdk file out to about 1700MB. </p>
 <p>Have patience at this point. The webmin window you used to start the install might quit working. That is OK. You will know the script has completed when the Linux virtual machine reboots.Be aware that the script might upgrade the webmin application which sometimes prevents the Command Shell from working again until after the reboot. You will recognize the reboot by watching the Oracel VM VirtualBox window. After the reboot, the webmin should work again on port 12321, and you might notice a new version number if you browse to it.
 <p>Once rebooted, if all went well, the prerequisites for the diysha product are now installed. The turnkeylinux virtual machine is running on your network, and is accessible from, say, browsers running inside your home network. It should not yet be visible to the internet outside, although that is a function of your router setup and not of this virtual machine.</p>
