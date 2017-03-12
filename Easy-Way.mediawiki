@@ -54,9 +54,9 @@ sh run_prereq.sh</code><br/>
 and ENTER. </p>
 <p align = 'center'><img alt='webshell05' src='installScreens/webshell05.gif'/></p>
 To see what is happening:<br/><code>
-tail -5 HaPrerequisites.log</code>.
+tail -f HaPrerequisites.log</code>.<br/>
 It will take a while to download the various items it needs, and it also compiles and installs a significant amount of software, expanding the vmdk file out to about 1700MB. </p>
-<p>Have patience at this point. The webmin window you used to start the install might quit working. That is OK. You will know the script has completed when the Linux virtual machine reboots.Be aware that the script might upgrade the webmin application which sometimes prevents the Command Shell from working again until after the reboot. You will recognize the reboot by watching the Oracel VM VirtualBox window. After the reboot, the webmin should work again on port 12321, and you might notice a new version number if you browse to it.
+<p>Have patience at this point. The web shell window you used to start the install will disconnect. That is OK. You will know the script has completed when the Linux virtual machine reboots.Be aware that the script might upgrade the webmin application which sometimes prevents the Command Shell from working again until after the reboot. You will recognize the reboot by watching the Oracel VM VirtualBox window. After the reboot, the web shell should work again on port 12320.
 <p>Once rebooted, if all went well, the prerequisites for the diysha product are now installed. The turnkeylinux virtual machine is running on your network, and is accessible from, say, browsers running inside your home network. It should not yet be visible to the internet outside, although that is a function of your router setup and not of this virtual machine.</p>
 <p><a href='Diysha-for-TurnKeyLinux'>Next</a></p>
 <p><a href='Getting-Started'>Previous</a></p>
