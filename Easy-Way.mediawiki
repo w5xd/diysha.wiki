@@ -47,11 +47,11 @@ Clone the git archive using this command:<br/>
 git clone https://github.com/w5xd/diysha.git /var/diysha
 </code>
 <p align='center'><img alt='diysha webshell04' src='installScreens/webshell04.gif'/></p>
-<p>Now you have  third security decision to make. You just downloaded executable files from this website. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decide whether to trust them with that access. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then, use the Tools menu to select Command Shell. Then type in<br/>
+<p>Now you have  third security decision to make. You just downloaded executable files from this website. Your PC is protected from any direct access by VirtualBox, but they will have full access to your home network and the internet. You have to decide whether to trust them with that access. They are unix shell scripts that are open source, so they are available for inspection. At your own risk, then, type in<br/>
 <code>cd /var/diysha/turnkeylinux</code><br/>
-and click Execute Command. Then<br/><code>
+and ENTER. Then<br/><code>
 sh run_prereq.sh</code><br/>
-and click Execute Command. </p>
+and ENTER. </p>
 <p align = 'center'><img alt='webshell05' src='installScreens/webshell05.gif'/></p>
 To see what is happening:<br/><code>
 tail -5 HaPrerequisites.log</code>.
