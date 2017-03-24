@@ -9,7 +9,5 @@ The final step is to expose the apache server running diysha to the internet via
 This is what the rule looks like. Note that port 22 is not required by diysha. It allows remote secure shell login, and is useful only if you want to remotely login and make configuration changes to diysha itself. Only port 443 is required for diysha. 
 
 <p align='center'><img alt='diysha router' src='installScreens/router.gif'/></p>
-
-
-<p><a href='Configuration-Details'>Previous</a></p>
 <p><a href='Webcam-Support'>Next</a></p>
+<p><a href='Configuration-Details'>Previous</a></p>
