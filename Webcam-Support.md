@@ -10,5 +10,5 @@ You must configure VirtualBox on the host to share some directory with the virtu
 <pre>mount -t vboxsf vboxShare /root/vboxShare #the first "vboxShare" is a name that matches what the host setup</pre>
 At this point, the virtual machine can access files on the host. Recognize that this is another security hole.
 </p>
-<p><a href='Router-Setup'>Previous</a></p>
 <p><a href='Always-Available-Server'>Next</a><br/></p>
+<p><a href='Router-Setup'>Previous</a></p>
