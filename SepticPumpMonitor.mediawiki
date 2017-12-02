@@ -17,7 +17,7 @@ The weather-proof outlet box at the tank itself was too small to accommodate
 the three parts in this circuit. Inside the house is a much bigger outlet
 box that houses the septic over-full alarm. In my installation, the dedicated
 pump Line circuit is also routed through the alarm box, so these three parts
-are installed there, where this is room.
+are installed there, where there is room.
 
 I tried to omit the miniature 110VAC relay and make the current sensor
 directly connect to the Insteon Sense #1. It sort-of works. While ON,
