@@ -8,7 +8,10 @@ pump goes on and goes off.
 The sensor device will trigger on less than 1A on the Line wire threaded
 through it, so put it on a line that only feeds the pump. This is usually
 not difficult to arrange since building codes typically mandate a
-septic pump gets its own 110VAC circuit.
+septic pump gets its own 110VAC circuit. The Insteon Relay does not control
+anything. It is used simply as a sensor. When the pump comes on, the
+current sensor activates the relay, which activates the insteon relay,
+which I have linked to my power line modem.
 
 I tried to omit the miniature 110VAC relay and make the current sensor
 directly connect to the Insteon Sense #1. It sort-of works. While ON,
