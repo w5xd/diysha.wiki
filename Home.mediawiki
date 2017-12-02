@@ -13,6 +13,7 @@ I am simply not willing to provide any vendor with that much information about m
 <a href='wiki/Configuration-Details'>Configuration Details </a><br/>
 <a href='wiki/Router-Setup'>Router Setup</a><br/>
 <a href='wiki/Webcam-Support'>Webcam Support</a><br/>
+<a href='wiki/Insteon-Support'>Insteon Support</a><br/>
 <a href='wiki/Always-Available-Server'>Always Available Server</a><br/>
 <a href='wiki/Isolating-Foreign-Network-Devices'>Isolating Foreign Network Devices</a><br/>
 
