@@ -5,3 +5,7 @@ pump goes on and goes off.
 
 <img alt='SepticPumpMonitor.png' src='Insteon/SepticPumpMonitor.png'/>
 
+The sensor device will trigger on less than 1A on the Line wire threaded
+through it, so put it on a line that only feeds the pump. This is usually
+not difficult to arrange since building codes typically mandate a
+septic pump gets its own 110VAC circuit.
